@@ -1,0 +1,88 @@
+{
+    "welcome": "Enter your home",
+    "app_name": "Hogaruno",
+    "auth": {
+        "login_title": "Log In",
+        "register_title": "Create Account",
+        "email_placeholder": "you@email.com",
+        "password_placeholder": "Password",
+        "login_button": "Log In",
+        "register_button": "Sign Up",
+        "no_account": "Don't have an account?",
+        "has_account": "Already have an account?"
+    },
+    "nav": {
+        "home": "Home",
+        "reservations": "Reservations",
+        "notices": "Notices",
+        "payments": "Payments",
+        "profile": "Profile"
+    },
+    "welcome_screen": {
+        "welcome_to": "Welcome to",
+        "slogan": "Your whole building, in one place",
+        "description": "Manage reservations, payments, and community communication simply and efficiently.",
+        "start_button": "Get Started"
+    },
+    "home": {
+        "welcome_user": "Hello, {{name}}",
+        "my_building": "My Building",
+        "quick_actions": "Quick Actions"
+    },
+    "common": {
+        "all": "All",
+        "upcoming": "Upcoming",
+        "past": "Past",
+        "today": "Today",
+        "thisWeek": "This Week"
+    },
+    "reservations": {
+        "new": "New Reservation",
+        "availableAreas": "Available Areas",
+        "myReservations": "My Reservations"
+    },
+    "notices": {
+        "markAllRead": "Mark all as read",
+        "elevatorMaintenance": "Elevator Maintenance",
+        "elevatorDesc": "Preventive maintenance will be performed on Tuesday, February 4th from 09:00 AM.",
+        "paymentReminder": "Payment Reminder",
+        "paymentDesc": "February common expenses are due on February 5th.",
+        "meeting": "Homeowners Meeting",
+        "meetingDesc": "Extraordinary meeting to discuss building improvement projects.",
+        "waterCut": "Scheduled Water Cut",
+        "waterCutDesc": "The water company informs of a scheduled water cut for January 30th."
+    },
+    "payments": {
+        "pending": "Pending",
+        "febExpenses": "February Common Expenses",
+        "due": "Due:",
+        "statusPending": "Pending",
+        "uploadReceipt": "Upload Receipt",
+        "history": "History",
+        "janExpenses": "January Common Expenses",
+        "decExpenses": "December Common Expenses",
+        "novExpenses": "November Common Expenses",
+        "paid": "Paid on:",
+        "statusPaid": "Paid",
+        "download": "Download"
+    },
+    "profile": {
+        "unit": "Unit",
+        "family": "Family",
+        "settings": "Settings",
+        "language": "Language",
+        "about": "About Hogaruno",
+        "logout": "Log Out",
+        "adminOf": "Administrator of",
+        "adminTools": "Admin Tools",
+        "manageUnits": "Manage Units",
+        "manageAreas": "Manage Reservable Areas",
+        "createNotice": "Create Notice",
+        "maintenanceFees": "Maintenance Fees",
+        "paymentStatus": "Payment Status"
+    },
+    "role": {
+        "owner": "Owner",
+        "resident": "Resident"
+    }
+}

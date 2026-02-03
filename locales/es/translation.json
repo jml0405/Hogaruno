@@ -1,0 +1,81 @@
+{
+  "welcome": "Entra a tu hogar",
+  "app_name": "Hogaruno",
+  "auth": {
+    "login_title": "Iniciar Sesión",
+    "register_title": "Crear Cuenta",
+    "email_placeholder": "tu@email.com",
+    "password_placeholder": "Contraseña",
+    "login_button": "Entrar",
+    "register_button": "Registrarse",
+    "no_account": "¿No tienes cuenta?",
+    "has_account": "¿Ya tienes cuenta?"
+  },
+  "nav": {
+    "home": "Inicio",
+    "reservations": "Reservas",
+    "notices": "Avisos",
+    "payments": "Pagos",
+    "profile": "Perfil"
+  },
+  "welcome_screen": {
+    "welcome_to": "Bienvenido a",
+    "slogan": "Todo tu edificio, en un solo lugar",
+    "description": "Gestiona reservas, pagos y comunicación con tu comunidad de forma simple y eficiente.",
+    "start_button": "Comenzar"
+  },
+  "home": {
+    "welcome_user": "Hola, {{name}}",
+    "my_building": "Mi Edificio",
+    "quick_actions": "Acciones Rápidas"
+  },
+  "common": {
+    "all": "Todas",
+    "upcoming": "Próximas",
+    "past": "Pasadas",
+    "today": "Hoy",
+    "thisWeek": "Esta Semana"
+  },
+  "reservations": {
+    "new": "Nueva Reserva",
+    "availableAreas": "Áreas Disponibles",
+    "myReservations": "Mis Reservas"
+  },
+  "notices": {
+    "markAllRead": "Marcar todo como leído",
+    "elevatorMaintenance": "Mantención de Ascensores",
+    "elevatorDesc": "Se realizará mantención preventiva el día martes 4 de febrero desde las 09:00 hrs.",
+    "paymentReminder": "Recordatorio de Pago",
+    "paymentDesc": "Los gastos comunes de febrero vencen el 5 de febrero.",
+    "meeting": "Reunión de Copropietarios",
+    "meetingDesc": "Se realizará reunión extraordinaria para discutir proyectos de mejora del edificio.",
+    "waterCut": "Corte de Agua Programado",
+    "waterCutDesc": "La empresa sanitaria informa corte de agua programado para el 30 de enero."
+  },
+  "payments": {
+    "pending": "Pendientes",
+    "febExpenses": "Gastos Comunes Febrero",
+    "due": "Vence:",
+    "statusPending": "Pendiente",
+    "uploadReceipt": "Subir Comprobante",
+    "history": "Historial",
+    "janExpenses": "Gastos Comunes Enero",
+    "decExpenses": "Gastos Comunes Diciembre",
+    "novExpenses": "Gastos Comunes Noviembre",
+    "paid": "Pagado el:",
+    "statusPaid": "Pagado",
+    "download": "Descargar"
+  },
+  "profile": {
+    "unit": "Unidad",
+    "family": "Familia",
+    "settings": "Configuración",
+    "language": "Idioma",
+    "about": "Acerca de Hogaruno",
+    "logout": "Cerrar Sesión"
+  },
+  "role": {
+    "owner": "Propietario",
+    "resident": "Residente"
+  }
+}
